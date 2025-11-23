@@ -1,0 +1,114 @@
+﻿###########################################
+bricks_workshop = {
+	is_foreign = no
+	pop_type = laborers
+	max_levels = workshop_max_level
+
+	category = basic_industry_category
+
+	employment_size = workshop_employment
+	
+	town = yes
+	city = yes
+	st_meg = yes
+	st_met = yes
+
+	build_time = workshop_build_time
+	
+	unique_production_methods = {
+		stone_bricks_workshop_maintenance = {
+			stone = 0.4
+			produced = masonry
+			output = 0.55
+			category = workshop_input
+		}
+		clay_bricks_workshop_maintenance = {
+			clay = 0.8
+			produced = masonry
+			output = 0.55
+			category = workshop_input
+		}
+	}
+
+	construction_demand = workshop_construction
+
+	custom_tags = { workshop }
+	obsolete = mason
+
+}
+
+###########################################
+bricks_manufactory = {
+	is_foreign = no
+	pop_type = laborers
+	max_levels = manufactory_max_level
+
+	category = basic_industry_category
+	
+	employment_size = manufactory_employment
+
+	town = yes
+	city = yes
+	st_meg = yes
+	st_met = yes
+
+	build_time = manufactory_build_time
+
+	unique_production_methods = {
+		stone_bricks_manufactory_maintenance = {
+			stone = 1.45
+			produced = masonry
+			output = 2.0
+			category = workshop_input
+		}
+		clay_bricks_manufactory_maintenance = {
+			clay = 2.9
+			produced = masonry
+			output = 2.0
+			category = workshop_input
+		}
+	}
+
+	obsolete = bricks_workshop
+
+	custom_tags = { midgame_manufactory }
+	construction_demand = manufactory_construction
+}
+
+
+bricks_mill = {
+	is_foreign = no
+	pop_type = laborers
+	max_levels = mills_max_level
+
+	category = basic_industry_category
+
+	employment_size = mills_employment
+
+	town = yes
+	city = yes
+	st_meg = yes
+	st_met = yes
+
+	build_time = mills_build_time
+
+	unique_production_methods = {
+		stone_bricks_mill_maintenance = {
+			stone = 2.5
+			produced = masonry
+			output = 4.0
+			category = workshop_input
+		}
+		clay_bricks_mill_maintenance = {
+			clay = 5.0
+			produced = masonry
+			output = 4.0
+			category = workshop_input
+		}
+	}
+
+	obsolete = bricks_manufactory
+
+	custom_tags = { lategame_manufactory }
+	construction_demand = mill_construction
+}

@@ -1,0 +1,32 @@
+﻿l_english:
+
+ stone_bricks_workshop: "Stone Bricks Workshop"
+ clay_bricks_workshop: "Clay Bricks Workshop"
+ stone_bricks_workshop_maintenance_desc: "Stone being a very durable material is well sought after for constructing buildings, especially for those expected to last for a long time. However, stone itself is not easily handleable for construction out of the ground, so shaping it into regular blocks allows for greater and more easily utilization."
+ clay_bricks_workshop_maintenance_desc: "Clay is a material very easy to handle and work with. Shaping it into regular-sized blocks and then firing them to make them waterproof allows for an easily available and fast-producing constructing material that can be used for almost any type of building."
+
+ stone_bricks_manufactory: "Stone Bricks Manufactory"
+ clay_bricks_manufactory: "Clay Bricks Manufactory"
+ stone_bricks_manufactory_maintenance_desc: "Stone being a very durable material is well sought after for constructing buildings, especially for those expected to last for a long time. However, stone itself is not easily handleable for construction out of the ground, so shaping it into regular blocks allows for greater and more easily utilization."
+ clay_bricks_manufactory_maintenance_desc: "Clay is a material very easy to handle and work with. Shaping it into regular-sized blocks and then firing them to make them waterproof allows for an easily available and fast-producing constructing material that can be used for almost any type of building."
+
+ stone_bricks_mill: "Stone Bricks Mill"
+ clay_bricks_mill: "Clay Bricks Mill"
+ stone_bricks_mill_maintenance_desc: "Stone being a very durable material is well sought after for constructing buildings, especially for those expected to last for a long time. However, stone itself is not easily handleable for construction out of the ground, so shaping it into regular blocks allows for greater and more easily utilization."
+ clay_bricks_mill_maintenance_desc: "Clay is a material very easy to handle and work with. Shaping it into regular-sized blocks and then firing them to make them waterproof allows for an easily available and fast-producing constructing material that can be used for almost any type of building."
+ 
+ bricks_workshop: "Bricks Workshop"
+ bricks_workshop_desc: "Bricks are essential in the construction of buildings in our realm. Shifting the production into larger workshops will ensure more bricks can be produced."
+ 
+ bricks_manufactory: "Bricks Manufactory"
+ bricks_manufactory_desc: "The ever-increasing demand of bricks both for our construction projects requires us to increase the capabilities of our bricks production."
+ 
+ bricks_mill: "Bricks Mill"
+ bricks_mill_desc: "Dedicated Brick Mills will be able to increase our production of bricks further than ever before. Massive brick kilns will allow us to be able to meet the increasing demand for bricks."
+ 
+ bricks_workshop_advance: "$bricks_workshop$"
+ bricks_workshop_advance_desc: "$bricks_workshop_desc$"
+ bricks_manufactory_advance: "$bricks_manufactory$"
+ bricks_manufactory_advance_desc: "$bricks_manufactory_desc$"
+ bricks_mill_advance: "$bricks_mill$"
+ bricks_mill_advance_desc: "$bricks_mill_desc$"
