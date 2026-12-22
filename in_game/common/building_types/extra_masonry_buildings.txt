@@ -1,13 +1,16 @@
 ﻿###########################################
 bricks_workshop = {
+	audio_tier = 2
 	is_foreign = no
 	pop_type = laborers
 	max_levels = workshop_max_level
+	startup_ramp_target = workshop_startup_ramp_target
 
 	category = basic_industry_category
 
-	employment_size = workshop_employment
+	employment_size = 0.5
 	
+	rural_settlement = yes
 	town = yes
 	city = yes
 	st_meg = yes
@@ -18,14 +21,16 @@ bricks_workshop = {
 	unique_production_methods = {
 		stone_bricks_workshop_maintenance = {
 			stone = 0.4
+			tools = 0.05
 			produced = masonry
-			output = 0.55
+			output = 0.75
 			category = workshop_input
 		}
 		clay_bricks_workshop_maintenance = {
 			clay = 0.8
+			tools = 0.05
 			produced = masonry
-			output = 0.55
+			output = 0.75
 			category = workshop_input
 		}
 	}
@@ -39,14 +44,17 @@ bricks_workshop = {
 
 ###########################################
 bricks_manufactory = {
+	audio_tier = 3
 	is_foreign = no
 	pop_type = laborers
 	max_levels = manufactory_max_level
+	startup_ramp_target = manufactory_startup_ramp_target
 
 	category = basic_industry_category
 	
-	employment_size = manufactory_employment
+	employment_size = 0.75
 
+	rural_settlement = yes
 	town = yes
 	city = yes
 	st_meg = yes
@@ -56,15 +64,17 @@ bricks_manufactory = {
 
 	unique_production_methods = {
 		stone_bricks_manufactory_maintenance = {
-			stone = 1.45
+			stone = 0.8
+			tools = 0.1
 			produced = masonry
-			output = 2.0
+			output = 1.5
 			category = workshop_input
 		}
 		clay_bricks_manufactory_maintenance = {
-			clay = 2.9
+			clay = 1.6
+			tools = 0.1
 			produced = masonry
-			output = 2.0
+			output = 1.5
 			category = workshop_input
 		}
 	}
@@ -77,14 +87,18 @@ bricks_manufactory = {
 
 
 bricks_mill = {
+	audio_tier = 5
 	is_foreign = no
 	pop_type = laborers
+	is_mill = yes		#unique
 	max_levels = mills_max_level
+	startup_ramp_target = mills_startup_ramp_target
 
 	category = basic_industry_category
 
-	employment_size = mills_employment
+	employment_size = 1
 
+	rural_settlement = yes
 	town = yes
 	city = yes
 	st_meg = yes
@@ -94,15 +108,17 @@ bricks_mill = {
 
 	unique_production_methods = {
 		stone_bricks_mill_maintenance = {
-			stone = 2.5
+			stone = 1.6
+			tools = 0.2
 			produced = masonry
-			output = 4.0
+			output = 4
 			category = workshop_input
 		}
 		clay_bricks_mill_maintenance = {
-			clay = 5.0
+			clay = 3.2
+			tools = 0.2
 			produced = masonry
-			output = 4.0
+			output = 4
 			category = workshop_input
 		}
 	}

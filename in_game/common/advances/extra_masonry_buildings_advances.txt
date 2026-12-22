@@ -1,8 +1,8 @@
 ﻿bricks_workshop_advance = {
-	age = age_4_reformation
+	age = age_3_discovery
 	
 	unlock_building = bricks_workshop
-	requires = slitting_mills
+	requires = construction_speed_discovery
 }
 
 bricks_manufactory_advance = {
